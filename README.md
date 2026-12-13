@@ -1,4 +1,4 @@
-# Walt Disney World Operations & Capital Allocation Dashboard
+# Walt Disney Parks Operations & Capital Allocation Dashboard
 
 Interactive Streamlit dashboard analyzing April–September 2024 operating, financial, and guest-survey data across Walt Disney World's five parks.
 
